@@ -6,4 +6,4 @@
 
 Link:
 
-[1. Sertifikasi YugabyteDB](https://www.credential.net/profile/googleuser172990/wallet)
+[1. Sertifikasi YugabyteDB](https://www.credential.net/profile/fadlibirdiezeinda/wallet)
